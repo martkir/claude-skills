@@ -1,0 +1,7 @@
+interface:
+  display_name: "Go Backend Review"
+  short_description: "Review Go backend changes without altering behavior"
+  default_prompt: "Review the completed Go backend change, remove proven dead code, simplify it without changing behavior, and report verification evidence."
+
+policy:
+  allow_implicit_invocation: false

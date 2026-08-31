@@ -1,0 +1,7 @@
+interface:
+  display_name: "Go Backend Implementation"
+  short_description: "Implement and validate InvoicePilot Go backend flows"
+  default_prompt: "Implement the requested InvoicePilot Go backend flow from its mapped contracts, then review and validate it."
+
+policy:
+  allow_implicit_invocation: false
